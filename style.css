@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -36,16 +35,32 @@ header {
 
 nav {
     display: flex;
-    gap: 30px;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    max-width: 650px;
 }
 
 nav a {
-    color: #aaaabd;
+    flex: 0 0 120px;
+    background: linear-gradient(135deg, #7c3aed, #a855f7);
+    color: white;
     text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 10px;
     transition: 0.3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 120px;
+    height: 45px;
+    white-space: nowrap;
 }
 
 nav a:hover {
+    box-shadow: 0 0 25px #8b5cf688;
+    transform: translateY(-3px);
     color: #a78bfa;
 }
 
@@ -53,9 +68,20 @@ nav a:hover {
     background: linear-gradient(135deg, #7c3aed, #a855f7);
     color: white;
     text-decoration: none;
-    padding: 12px 24px;
-    border-radius: 10px;
+    padding: 22px 45px;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 14px;
+    min-width: 230px;
+    text-align: center;
+    display: inline-block;
     transition: 0.3s;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+
+.nav-btn {
+    font-size: 15px !important;
 }
 
 .nav-btn:hover, .main-btn:hover {
@@ -70,6 +96,9 @@ nav a:hover {
     justify-content: space-between;
     padding: 80px 10%;
     gap: 50px;
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
 }
 
 .hero-content {
@@ -129,6 +158,7 @@ h1 span {
     background: #7c3aed;
     filter: blur(130px);
     opacity: 0.5;
+    animation: pulse 2s ease-in-out infinite;
 }
 
 .code-card {
@@ -140,6 +170,7 @@ h1 span {
     border-radius: 20px;
     box-shadow: 0 20px 70px #0008;
     direction: ltr;
+    animation: float 2s ease-in-out infinite;
 }
 
 .code-card span {
@@ -205,17 +236,26 @@ h1 span {
     background: #19192d;
     border: 1px solid #ffffff12;
     border-radius: 15px;
-    transition: 0.3s;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
 }
 
 .service:hover {
-    transform: translateY(-8px);
-    border-color: #8b5cf6;
+    transform: translateY(-12px) scale(1.03);
+    background: #211a38;
+    border-color: #9333ea;
+    box-shadow: 0 10px 35px #9333ea35;
 }
 
 .service h3 {
     color: #a78bfa;
     margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+.service:hover h3 {
+    color: #c4a5ff;
 }
 
 .service p {
@@ -235,66 +275,13 @@ footer {
     border-top: 1px solid #ffffff12;
 }
 
-@media (max-width: 850px) {
-    header {
-        flex-wrap: wrap;
-        gap: 20px;
-    }
-
-    nav {
-        gap: 12px;
-        flex-wrap: wrap;
-    }
-
-    .hero {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .hero-buttons {
-        justify-content: center;
-    }
-
-    .service-boxes {
-        flex-direction: column;
-    }
-}
-
-@media (max-width: 480px) {
-    h1 {
-        font-size: 34px;
-    }
-
-    .hero-image {
-        min-width: 0;
-        width: 100%;
-    }
-
-    .code-card {
-        width: 100%;
-    }
-
-    .nav-btn {
-        display: none;
-    }
-}
-
-.code-card {
-    animation: float 2s ease-in-out infinite;
-}
-
 @keyframes float {
     0%, 100% {
         transform: translateY(0);
     }
-
     50% {
         transform: translateY(-30px);
     }
-}
-
-.glow {
-    animation: pulse 2s ease-in-out infinite;
 }
 
 @keyframes pulse {
@@ -302,33 +289,13 @@ footer {
         opacity: 0.2;
         transform: scale(0.8);
     }
-
     50% {
         opacity: 0.9;
         transform: scale(1.3);
     }
 }
 
-.service {
-    position: relative;
-    overflow: hidden;
-    transition: all 0.4s ease;
-}
-
-.service:hover {
-    transform: translateY(-12px) scale(1.03);
-    background: #211a38;
-    border-color: #9333ea;
-    box-shadow: 0 10px 35px #9333ea35;
-}
-
-.service h3 {
-    transition: 0.3s;
-}
-
-.service:hover h3 {
-    color: #c4a5ff;
-}
+/* نمونه‌کارها */
 
 .portfolio {
     padding: 90px 10%;
@@ -347,35 +314,47 @@ footer {
 }
 
 .portfolio-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto 0;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
 }
 
 .portfolio-card {
-    background: #19192d;
-    border: 1px solid #ffffff15;
-    border-radius: 18px;
+    position: relative;
     overflow: hidden;
-    transition: 0.4s;
+    border: 1px solid #8b5cf6;
+    border-radius: 16px;
+    background: rgba(13, 12, 32, .94);
+    box-shadow: 0 0 14px #8b5cf622;
+    transition: transform .25s ease, box-shadow .25s ease;
 }
 
 .portfolio-card:hover {
-    transform: translateY(-12px);
-    border-color: #9333ea;
-    box-shadow: 0 15px 35px #9333ea35;
+    transform: translateY(-7px);
+    box-shadow: 0 0 24px #a855f799;
 }
 
 .portfolio-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
     display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    object-fit: cover;
+    cursor: zoom-in;
     transition: 0.5s;
 }
 
 .portfolio-card:hover img {
     transform: scale(1.07);
+}
+
+.portfolio-card h3 {
+    color: #fff;
+    padding: 13px 8px;
+    font-size: 14px;
 }
 
 .portfolio-info {
@@ -392,30 +371,18 @@ footer {
     font-size: 14px;
 }
 
-@media (max-width: 850px) {
-    .portfolio-container {
-        grid-template-columns: 1fr;
-    }
-}
-
-.portfolio-card img {
-    cursor: pointer;
-}
-
-/* افکت حرفه‌ای نمایش تصاویر */
+/* نمایش بزرگ تصاویر */
 
 .image-modal {
     display: none;
     position: fixed;
-    z-index: 9999;
+    z-index: 99999;
     inset: 0;
-    background: rgba(5, 5, 15, 0.92);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    justify-content: center;
+    background: rgba(3, 2, 12, .94);
+    backdrop-filter: blur(10px);
+    padding: 55px 20px 25px;
     align-items: center;
-    padding: 30px;
-    opacity: 0;
+    justify-content: center;
 }
 
 .image-modal.show {
@@ -424,26 +391,23 @@ footer {
 }
 
 .image-modal img {
-    max-width: 90%;
+    max-width: min(1100px, 94vw);
     max-height: 85vh;
     object-fit: contain;
-    border-radius: 18px;
-    box-shadow: 0 0 45px #9333ea90;
-    transform: scale(0.7);
-}
-
-.image-modal.show img {
-    animation: imageZoom 0.45s ease forwards;
+    border: 2px solid #a855f7;
+    border-radius: 16px;
+    box-shadow: 0 0 35px #9333ea88;
 }
 
 .close-modal {
     position: absolute;
-    top: 20px;
-    right: 35px;
+    top: 15px;
+    right: 25px;
+    border: 0;
     color: white;
-    font-size: 45px;
+    background: transparent;
+    font-size: 42px;
     cursor: pointer;
-    transition: 0.3s;
     z-index: 10000;
 }
 
@@ -457,16 +421,8 @@ footer {
     to { opacity: 1; }
 }
 
-@keyframes imageZoom {
-    from {
-        transform: scale(0.7);
-        opacity: 0;
-    }
-    to {
-        transform: scale(1);
-        opacity: 1;
-    }
-}
+/* منوی موبایل */
+
 .menu-toggle {
     display: none;
     background: transparent;
@@ -506,16 +462,27 @@ footer {
         display: none;
     }
 }
+
+/* نمایش تدریجی */
+
 .reveal {
     opacity: 0;
-    transform: translateY(40px);
-    transition: all 0.8s ease;
+    transform: translateY(50px) scale(0.96);
+    filter: blur(8px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(.2,.8,.2,1),
+        filter 0.8s ease;
 }
 
 .reveal.show {
     opacity: 1;
-    transform: translateY(0);
+    transform: translateY(0) scale(1);
+    filter: blur(0);
 }
+
+/* دکمه بازگشت به بالا */
+
 #backToTop {
     position: fixed;
     bottom: 25px;
@@ -538,6 +505,9 @@ footer {
     background: #a855f7;
     transform: translateY(-5px);
 }
+
+/* افکت تایپ */
+
 .typing-text {
     margin: 20px 0;
     font-size: 24px;
@@ -557,11 +527,8 @@ footer {
         border-color: transparent;
     }
 }
-.hero {
-    position: relative;
-    overflow: hidden;
-    isolation: isolate;
-}
+
+/* نور بنفش پس‌زمینه */
 
 .hero::before {
     content: "";
@@ -583,12 +550,26 @@ footer {
         transform: translate(0, 0);
         opacity: 0.15;
     }
-
     to {
         transform: translate(-100px, 50px);
         opacity: 0.4;
     }
 }
+
+/* لوگو */
+
+.logo-text {
+    color: #fff;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-shadow: 0 0 12px #a855f7, 0 0 25px #7c3aed;
+}
+
+.logo-text span {
+    color: #c084fc;
+}
+
 .logo img {
     width: 130px;
     height: auto;
@@ -596,202 +577,375 @@ footer {
     object-fit: contain;
     border-radius: 8px;
 }
-header nav a {
+
+/* افکت نئونی دکمه‌ها */
+
+button,
+.nav-btn,
+.main-btn {
     position: relative;
-    text-decoration: none;
-    transition: color 0.3s ease;
-}
-
-header nav a::after {
-    content: "";
-    position: absolute;
-    right: 0;
-    bottom: -8px;
-    width: 0;
-    height: 2px;
-    background: #a855f7;
-    box-shadow: 0 0 10px #a855f7;
-    transition: width 0.3s ease;
-}
-
-header nav a:hover {
-    color: #a855f7;
-}
-
-header nav a:hover::after {
-    width: 100%;
-}
-.nav-btn {
-    transition: all 0.3s ease;
-}
-
-.nav-btn:hover {
-    background: #a855f7;
-    box-shadow: 0 0 15px #9333ea,
-                0 0 30px #9333ea80;
-    transform: translateY(-3px);
-}
-.stats {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 40px;
-    padding: 70px 20px;
-    flex-wrap: wrap;
-    background: #0d0e1c;
-}
-
-.stat-box {
-    text-align: center;
-    width: 220px;
-    padding: 30px 20px;
-    background: #141528;
-    border: 1px solid #9333ea50;
-    border-radius: 18px;
+    overflow: hidden;
     transition: 0.3s ease;
 }
 
-.stat-box:hover {
-    transform: translateY(-10px);
-    box-shadow: 0 0 25px #9333ea70;
-    border-color: #a855f7;
+button:hover,
+.nav-btn:hover,
+.main-btn:hover {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow:
+        0 0 10px #a855f7,
+        0 0 25px #9333ea,
+        0 0 45px #7c3aed;
 }
 
-.stat-box h2 {
-    font-size: 42px;
-    color: #a855f7;
-    margin-bottom: 10px;
+/* نور دنبال‌کننده ماوس */
+
+body {
+    cursor: default;
+    position: relative;
+    isolation: isolate;
 }
 
-.stat-box p {
-    color: #ccc;
-    font-size: 16px;
-}
-.whatsapp-btn {
+body::after {
+    content: "";
     position: fixed;
-    bottom: 25px;
-    right: 25px;
-    width: 55px;
-    height: 55px;
-    background: #25D366;
-    color: white;
+    width: 300px;
+    height: 300px;
     border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 28px;
-    text-decoration: none;
-    box-shadow: 0 0 20px #25D36680;
-    z-index: 9999;
-    transition: 0.3s;
+    background: radial-gradient(circle, #a855f722, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+    top: var(--mouse-y, -500px);
+    left: var(--mouse-x, -500px);
+    transform: translate(-50%, -50%);
 }
 
-.whatsapp-btn:hover {
-    transform: scale(1.15);
-    box-shadow: 0 0 30px #25D366;
-}
-.telegram-btn {
+/* مه بنفش متحرک کهکشانی */
+
+body::before {
+    content: "";
     position: fixed;
-    bottom: 25px;
-    right: 25px;
-    width: 55px;
-    height: 55px;
-    background: #229ED9;
-    color: white;
-    border-radius: 50%;
+    inset: -50%;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse at 30% 40%, #7c3aed30, transparent 30%),
+        radial-gradient(ellipse at 70% 60%, #c026d330, transparent 35%),
+        radial-gradient(ellipse at 50% 20%, #4c1d9555, transparent 30%);
+    filter: blur(55px);
+    animation: galaxyMove 18s ease-in-out infinite alternate;
+}
+
+@keyframes galaxyMove {
+    from {
+        transform: translate(-3%, -2%) rotate(0deg);
+    }
+    to {
+        transform: translate(3%, 2%) rotate(12deg);
+    }
+}
+
+/* سیاره فضایی ARYN */
+
+.space-planet {
+    position: relative;
+    width: 280px;
+    height: 280px;
     display: flex;
-    justify-content: center;
     align-items: center;
-    font-size: 28px;
-    text-decoration: none;
-    box-shadow: 0 0 20px #229ED980;
-    z-index: 9999;
-    transition: 0.3s;
+    justify-content: center;
+    margin: 30px auto;
+    perspective: 800px;
+    transition: transform 0.4s ease;
 }
 
-.telegram-btn:hover {
-    transform: scale(1.15);
-    box-shadow: 0 0 30px #229ED9;
-}
-.contact-form {
-    max-width: 550px;
-    margin: 40px auto 0;
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
+.planet {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background:
+        radial-gradient(circle at 30% 30%, #e9d5ff, #a855f7 25%, #581c87 65%, #080914 100%);
+    box-shadow:
+        inset -25px -15px 35px #080914,
+        0 0 35px #a855f7,
+        0 0 80px #7c3aed99;
+    animation: planetRotate 8s linear infinite;
 }
 
-.contact-form input,
-.contact-form textarea {
-    width: 100%;
-    padding: 16px;
-    background: #141528;
-    border: 1px solid #9333ea50;
-    border-radius: 12px;
+.planet-ring {
+    position: absolute;
+    width: 280px;
+    height: 90px;
+    border: 4px solid #c084fc;
+    border-radius: 50%;
+    transform: rotate(-25deg);
+    box-shadow: 0 0 15px #a855f7, inset 0 0 12px #a855f7;
+    animation: ringGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes planetRotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes ringGlow {
+    from { opacity: 0.6; }
+    to { opacity: 1; }
+}
+
+/* ستاره‌های شناور اطراف سیاره */
+
+.planet-star {
+    position: absolute;
+    color: #e9d5ff;
+    font-size: 25px;
+    text-shadow: 0 0 10px #c084fc, 0 0 25px #a855f7;
+    animation: floatingStar 3s ease-in-out infinite alternate;
+    z-index: 5;
+}
+
+.star-one {
+    top: 10px;
+    right: 35px;
+}
+
+.star-two {
+    bottom: 25px;
+    left: 20px;
+    animation-delay: 0.5s;
+}
+
+.star-three {
+    top: 90px;
+    left: 0;
+    animation-delay: 1s;
+}
+
+.star-four {
+    bottom: 5px;
+    right: 55px;
+    animation-delay: 1.5s;
+}
+
+@keyframes floatingStar {
+    from {
+        transform: translateY(0) scale(0.8) rotate(0deg);
+        opacity: 0.5;
+    }
+    to {
+        transform: translateY(-18px) scale(1.3) rotate(35deg);
+        opacity: 1;
+    }
+}
+
+.space-planet:hover {
+    transform: scale(1.08);
+}
+
+.space-planet:hover .planet {
+    box-shadow:
+        inset -25px -15px 35px #080914,
+        0 0 45px #c084fc,
+        0 0 100px #a855f7,
+        0 0 140px #7c3aed;
+}
+
+/* بخش تعرفه‌های ARYN */
+
+.pricing {
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.pricing h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.pricing h2 span {
+    color: #c084fc;
+    text-shadow: 0 0 15px #a855f7;
+}
+
+.pricing-subtitle {
+    color: #bbb;
+    margin-bottom: 55px;
+}
+
+.pricing-container {
+    display: flex !important;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.price-card {
+    position: relative;
+    display: block !important;
+    width: 300px;
+    padding: 35px 25px;
+    background: linear-gradient(145deg, #1b1030, #080914);
+    border: 1px solid #a855f766;
+    border-radius: 20px;
+    box-shadow: 0 0 20px #7c3aed22;
+    transition: 0.4s;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.price-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 35px #a855f799;
+}
+
+.price-card h3 {
+    font-size: 25px;
+    color: #d8b4fe;
+    margin-bottom: 25px;
+}
+
+.price-card h2 {
+    font-size: 27px;
+    color: #c084fc;
+    margin-bottom: 25px;
+}
+
+.price-card small {
+    font-size: 13px;
+}
+
+.price-card ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.price-card li {
+    padding: 12px 0;
+    border-bottom: 1px solid #ffffff15;
+    color: #ddd;
+}
+
+.price-card a {
+    display: block;
+    padding: 13px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #7c3aed, #c026d3);
     color: white;
-    font-family: inherit;
-    font-size: 15px;
-    outline: none;
-    transition: 0.3s;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 0 15px #9333ea55;
 }
 
-.contact-form input:focus,
-.contact-form textarea:focus {
-    border-color: #a855f7;
-    box-shadow: 0 0 15px #9333ea60;
+.price-card.popular {
+    border: 2px solid #c084fc;
+    transform: scale(1.05);
+    box-shadow: 0 0 30px #9333ea55;
 }
 
-.contact-form input::placeholder,
-.contact-form textarea::placeholder {
-    color: #999;
-}
-
-.contact-form textarea {
-    resize: vertical;
-}
-
-.contact-form button {
-    padding: 15px;
+.popular-label {
+    display: inline-block;
     background: #9333ea;
-    color: white;
-    border: none;
-    border-radius: 12px;
-    font-family: inherit;
-    font-size: 17px;
-    cursor: pointer;
-    transition: 0.3s;
+    padding: 7px 15px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    font-size: 13px;
 }
 
-.contact-form button:hover {
-    background: #a855f7;
-    box-shadow: 0 0 20px #9333ea;
-    transform: translateY(-3px);
+/* رفع مشکل مخفی شدن تعرفه‌ها و نمونه‌کارها */
+
+#pricing,
+#pricing.reveal,
+#pricing.reveal.show,
+#portfolio,
+#portfolio.reveal,
+#portfolio.reveal.show {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    filter: none !important;
+    transform: none !important;
 }
-document.addEventListener("DOMContentLoaded", function () {
-    const contactForm = document.getElementById("contactForm");
 
-    if (!contactForm) return;
+#pricing .price-card,
+#portfolio .portfolio-card {
+    opacity: 1 !important;
+    visibility: visible !important;
+    filter: none !important;
+}
 
-    contactForm.addEventListener("submit", function (e) {
-        e.preventDefault();
+/* تصویرهای نمونه‌کار */
 
-        const inputs = contactForm.querySelectorAll("input, textarea");
+.portfolio-showcase {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #a855f7;
+    box-shadow: 0 0 25px #8b5cf655;
+}
 
-        const name = inputs[0].value;
-        const phone = inputs[1].value;
-        const subject = inputs[2].value;
-        const description = inputs[3].value;
+.portfolio-showcase img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
 
-        const message =
-            "سلام، درخواست جدید طراحی سایت دارم:%0A%0A" +
-            "نام: " + encodeURIComponent(name) + "%0A" +
-            "شماره: " + encodeURIComponent(phone) + "%0A" +
-            "موضوع: " + encodeURIComponent(subject) + "%0A" +
-            "توضیحات: " + encodeURIComponent(description);
+/* واکنش‌گرایی */
 
-        window.open(
-            "https://t.me/ArynCraft?text=" + message,
-            "_blank"
-        );
-    });
-});
+@media (max-width: 900px) {
+    .portfolio-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 850px) {
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .service-boxes {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 520px) {
+    .portfolio-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 34px;
+    }
+
+    .hero-image {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .code-card {
+        width: 100%;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+}

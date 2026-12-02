@@ -1,60 +1,47 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>طراحی سایت حرفه‌ای</title>
+    <meta name="google-site-verification" content="eb4kUIQbdAE7KFQm5-nrFmhmLEmNk1UjvIO2hEBQCDk">
+    <meta name="description" content="ARYN - طراحی سایت مدرن، اختصاصی و حرفه‌ای">
+
+    <title>ARYN | طراحی سایت حرفه‌ای</title>
+
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
 </head>
 
-<div id="imageModal" class="image-modal">
-    <span class="close-modal">&times;</span>
-    <img id="modalImage" src="" alt="تصویر نمونه کار">
-</div>
-
-<script src="script.js"></script>
-<button id="backToTop">↑</button>
-<a href="https://t.me/ArynCraft"
-   class="telegram-btn"
-   target="_blank">
-    ✈
-</a>
-</a>
-</body>
-
 <body>
 
-
+    <!-- هدر -->
     <header>
         <div class="logo">
-    <img src="images/aryn-logo.png" alt="ARYN Logo">
-</div>
+            <span class="logo-text">ARYN<span>.</span></span>
+        </div>
 
-        <nav>
+        <button class="menu-toggle" id="menuToggle">☰</button>
 
-            <header>
-                <div class="logo">WEB<span>DESIGN</span></div>
+        <nav id="mainNav">
+            <a href="#">خانه</a>
+            <a href="#services">خدمات</a>
+            <a href="#pricing">تعرفه‌ها</a>
+            <a href="#portfolio">نمونه کارها</a>
+            <a href="#about">درباره ما</a>
+            <a href="#contact">تماس با ما</a>
+        </nav>
 
-                <button class="menu-toggle" id="menuToggle">☰</button>
-
-                <nav id="mainNav">
-                    <a href="#">خانه</a>
-                    <a href="#services">خدمات</a>
-                    <a href="#portfolio">نمونه کارها</a>
-                    <a href="#about">درباره ما</a>
-                    <a href="#contact">تماس با ما</a>
-                </nav>
-
-                <a href="#contact" class="nav-btn">شروع همکاری</a>
-            </header>
-
+        <a href="#contact" class="nav-btn">شروع همکاری</a>
     </header>
 
+    <!-- صفحه اصلی -->
     <main class="hero">
+
         <div class="hero-content">
             <span class="tag">طراحی سایت مدرن و اختصاصی</span>
+
             <h1>
                 ایده‌ات رو به
                 <span>واقعیت تبدیل کن!</span>
@@ -77,7 +64,18 @@
         </div>
 
         <div class="hero-image">
+            <div class="space-planet">
+                <div class="planet-ring"></div>
+                <div class="planet"></div>
+
+                <span class="planet-star star-one">✦</span>
+                <span class="planet-star star-two">✧</span>
+                <span class="planet-star star-three">✦</span>
+                <span class="planet-star star-four">✧</span>
+            </div>
+
             <div class="glow"></div>
+
             <div class="code-card">
                 <span>WEB DESIGN</span>
                 <h2>CREATE<br>YOUR FUTURE</h2>
@@ -89,23 +87,9 @@
         </div>
     </main>
 
-    <section id="services" class="services">
-        <section class="stats">
-    <div class="stat-box">
-        <h2 class="counter" data-target="25">0</h2>
-        <p>پروژه موفق</p>
-    </div>
+    <!-- خدمات -->
+    <section id="services" class="services reveal">
 
-    <div class="stat-box">
-        <h2 class="counter" data-target="20">0</h2>
-        <p>مشتری راضی</p>
-    </div>
-
-    <div class="stat-box">
-        <h2 class="counter" data-target="100">0</h2>
-        <p>درصد رضایت</p>
-    </div>
-</section>
         <h2>خدمات ما</h2>
         <p>هر چیزی که برای حضور حرفه‌ای در اینترنت نیاز داری</p>
 
@@ -127,67 +111,154 @@
         </div>
     </section>
 
-    <section id="portfolio" class="portfolio">
-        <h2>نمونه کارهای ما</h2>
-        <p>چند نمونه از طراحی‌های خلاقانه ما</p>
+    <!-- آمار -->
+    <section class="stats reveal">
 
-        <div class="portfolio-container">
+        <div class="stat-box">
+            <h2 class="counter" data-target="25">0</h2>
+            <p>پروژه موفق</p>
+        </div>
 
-            <div class="portfolio-card">
-                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700" alt="طراحی سایت شرکتی">
-                <div class="portfolio-info">
-                    <h3>سایت شرکتی</h3>
-                    <p>طراحی مدرن و حرفه‌ای</p>
-                </div>
-            </div>
+        <div class="stat-box">
+            <h2 class="counter" data-target="20">0</h2>
+            <p>مشتری راضی</p>
+        </div>
 
-            <div class="portfolio-card">
-                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=700" alt="فروشگاه اینترنتی">
-                <div class="portfolio-info">
-                    <h3>فروشگاه اینترنتی</h3>
-                    <p>فروش آنلاین محصولات</p>
-                </div>
-            </div>
-
-            <div class="portfolio-card">
-                <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=700" alt="طراحی سایت مدرن">
-                <div class="portfolio-info">
-                    <h3>سایت شخصی</h3>
-                    <p>طراحی اختصاصی و جذاب</p>
-                </div>
-            </div>
-
+        <div class="stat-box">
+            <h2 class="counter" data-target="100">0</h2>
+            <p>درصد رضایت</p>
         </div>
     </section>
 
-   <section id="contact" class="contact">
-    <h2>آماده شروع هستی؟</h2>
-    <p>برای سفارش طراحی سایت فرم زیر رو پر کن.</p>
+    <!-- تعرفه‌ها -->
+    <section id="pricing" class="pricing reveal">
 
-    <form class="contact-form" id="contactForm">
+        <h2>تعرفه طراحی سایت <span>ARYN</span></h2>
 
-        <input type="text" placeholder="نام و نام خانوادگی" required>
+        <p class="pricing-subtitle">
+            پکیج مناسب کسب‌وکارت رو انتخاب کن
+        </p>
 
-        <input type="tel" placeholder="شماره تماس" required>
+        <div class="pricing-container">
 
-        <input type="text" placeholder="موضوع پروژه" required>
+            <div class="price-card">
+                <h3>اقتصادی</h3>
+                <h2>۴,۹۰۰,۰۰۰ <small>تومان</small></h2>
 
-        <textarea placeholder="توضیحات پروژه‌ات..." rows="5" required></textarea>
+                <ul>
+                    <li>طراحی سایت معرفی</li>
+                    <li>نمایش مناسب موبایل</li>
+                    <li>۳ بخش اصلی</li>
+                    <li>طراحی ساده و زیبا</li>
+                </ul>
 
-        <button type="submit">ارسال درخواست</button>
+                <a href="#contact">سفارش پکیج</a>
+            </div>
 
-    </form>
-</section>
+            <div class="price-card popular">
+                <span class="popular-label">پیشنهاد ARYN</span>
+                <h3>حرفه‌ای</h3>
+                <h2>۹,۹۰۰,۰۰۰ <small>تومان</small></h2>
 
-    <footer id="about">
-        طراحی و ساخت سایت به دلخواه شما
+                <ul>
+                    <li>طراحی اختصاصی</li>
+                    <li>انیمیشن حرفه‌ای</li>
+                    <li>تا ۶ بخش</li>
+                    <li>فرم تماس</li>
+                    <li>نمایش موبایل و کامپیوتر</li>
+                </ul>
+
+                <a href="#contact">سفارش پکیج</a>
+            </div>
+
+            <div class="price-card">
+                <h3>اختصاصی</h3>
+                <h2>۱۷,۹۰۰,۰۰۰ <small>تومان</small></h2>
+
+                <ul>
+                    <li>طراحی کاملاً اختصاصی</li>
+                    <li>امکانات پیشرفته</li>
+                    <li>قابلیت توسعه</li>
+                    <li>امکانات سفارشی</li>
+                </ul>
+
+                <a href="#contact">سفارش پکیج</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- گالری ۲۰ نمونه‌کار -->
+    <section id="portfolio" class="portfolio reveal">
+
+        <h2>گالری طراحی‌های <span>ARYN</span></h2>
+        <p>برای دیدن هر طراحی روی تصویر کلیک کن</p>
+
+        <div class="portfolio-container">
+            <div class="portfolio-card"><img src="images/portfolio/01.svg" alt="نمونه طراحی ۱"><h3>طراحی شماره ۱</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/02.svg" alt="نمونه طراحی ۲"><h3>طراحی شماره ۲</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/03.svg" alt="نمونه طراحی ۳"><h3>طراحی شماره ۳</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/04.svg" alt="نمونه طراحی ۴"><h3>طراحی شماره ۴</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/05.svg" alt="نمونه طراحی ۵"><h3>طراحی شماره ۵</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/06.svg" alt="نمونه طراحی ۶"><h3>طراحی شماره ۶</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/07.svg" alt="نمونه طراحی ۷"><h3>طراحی شماره ۷</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/08.svg" alt="نمونه طراحی ۸"><h3>طراحی شماره ۸</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/09.svg" alt="نمونه طراحی ۹"><h3>طراحی شماره ۹</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/10.svg" alt="نمونه طراحی ۱۰"><h3>طراحی شماره ۱۰</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/11.svg" alt="نمونه طراحی ۱۱"><h3>طراحی شماره ۱۱</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/12.svg" alt="نمونه طراحی ۱۲"><h3>طراحی شماره ۱۲</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/13.svg" alt="نمونه طراحی ۱۳"><h3>طراحی شماره ۱۳</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/14.svg" alt="نمونه طراحی ۱۴"><h3>طراحی شماره ۱۴</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/15.svg" alt="نمونه طراحی ۱۵"><h3>طراحی شماره ۱۵</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/16.svg" alt="نمونه طراحی ۱۶"><h3>طراحی شماره ۱۶</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/17.svg" alt="نمونه طراحی ۱۷"><h3>طراحی شماره ۱۷</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/18.svg" alt="نمونه طراحی ۱۸"><h3>طراحی شماره ۱۸</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/19.svg" alt="نمونه طراحی ۱۹"><h3>طراحی شماره ۱۹</h3></div>
+            <div class="portfolio-card"><img src="images/portfolio/20.svg" alt="نمونه طراحی ۲۰"><h3>طراحی شماره ۲۰</h3></div>
+        </div>
+    </section>
+
+    <!-- تماس با ما -->
+    <section id="contact" class="contact reveal">
+
+        <h2>آماده شروع هستی؟</h2>
+        <p>برای سفارش طراحی سایت فرم زیر رو پر کن.</p>
+
+        <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="نام و نام خانوادگی" required>
+            <input type="tel" placeholder="شماره تماس" required>
+            <input type="text" placeholder="موضوع پروژه" required>
+            <textarea placeholder="توضیحات پروژه‌ات..." rows="5" required></textarea>
+
+            <button type="submit">ارسال درخواست</button>
+        </form>
+    </section>
+
+    <!-- درباره ما -->
+    <footer id="about" class="reveal">
+        <h3>ARYN</h3>
+        <p>طراحی و ساخت سایت به دلخواه شما</p>
+        <p>© تمامی حقوق برای ARYN محفوظ است.</p>
     </footer>
 
+    <!-- دکمه‌ها -->
+    <button id="backToTop">↑</button>
+
+    <a href="https://t.me/ArynCraft" class="telegram-btn" target="_blank" rel="noopener noreferrer">
+        ✈
+    </a>
+
+    <!-- پس‌زمینه فضایی -->
+    <div class="stars"></div>
+    <div class="stars stars2"></div>
+    <div class="stars stars3"></div>
+
+    <!-- نمایش تصاویر -->
     <div id="imageModal" class="image-modal">
-        <span class="close-modal">&times;</span>
+        <button class="close-modal" type="button" aria-label="بستن تصویر">&times;</button>
         <img id="modalImage" src="" alt="تصویر بزرگ">
     </div>
 
-</body>
+    <script src="script.js"></script>
 
+</body>
 </html>
